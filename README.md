@@ -1,2 +1,2 @@
-# coursera-flask-emotion-detector
-this  emtion detector coursera.
+# Final Project
+this  emotion detector coursera.
